@@ -1,0 +1,7 @@
+# Local build sources & intermediate assets (index.html is already standalone)
+assets/
+src/
+build.mjs
+process_assets.swift
+process_assets
+.DS_Store
